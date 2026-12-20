@@ -1,0 +1,131 @@
+
+.technologies-section {
+  padding: 100px 8%;
+  background: #090e1b;
+}
+
+.tech-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.tech-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.tech-heading span {
+  color: #58b5ff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.tech-heading h2 {
+  font-size: 38px;
+  margin: 18px 0;
+  color: #ffffff;
+}
+
+.tech-heading p {
+  color: #a5aec0;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.tech-card {
+  padding: 30px 15px;
+  text-align: center;
+  border: 1px solid rgba(120, 150, 200, 0.15);
+  border-radius: 15px;
+  background: linear-gradient(145deg, #111c30, #0c1424);
+  transition: 0.3s ease;
+}
+
+.tech-card:hover {
+  transform: translateY(-8px);
+  border-color: #58b5ff;
+  box-shadow: 0 10px 35px rgba(50, 140, 255, 0.12);
+}
+
+.tech-icon {
+  color: #62baff;
+  margin-bottom: 18px;
+}
+
+.tech-card h3 {
+  color: #ffffff;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.tech-card p {
+  color: #9ba8bd;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .technologies-section {
+    padding: 70px 6%;
+  }
+
+  .tech-heading h2 {
+    font-size: 29px;
+  }
+
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.tech-cta {
+  text-align: center;
+  margin-top: 55px;
+}
+
+.tech-cta p {
+  color: #aab7c8;
+  margin-bottom: 18px;
+}
+
+.tech-explore-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 22px;
+  color: #fff;
+  background: linear-gradient(135deg, #087cff, #00c6ff);
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.tech-explore-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 150, 255, 0.3);
+}
+
+.tech-explore-btn svg {
+  transition: transform 0.3s ease;
+}
+
+.tech-explore-btn:hover svg {
+  transform: translate(3px, -3px);
+}
+.page-back-container {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 30px;
+}

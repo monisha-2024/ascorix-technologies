@@ -1,0 +1,183 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #090e1b;
+  color: white;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 20px;
+  margin: 20px 0;
+  color: #58b5ff;
+  background: rgba(88, 181, 255, 0.08);
+  border: 1px solid rgba(88, 181, 255, 0.3);
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.back-button:hover {
+  color: #ffffff;
+  background: #087cff;
+  transform: translateX(-4px);
+}
+.not-found-page {
+  min-height: 65vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.not-found-page h1 {
+  font-size: 100px;
+  color: #58b5ff;
+  margin: 0;
+}
+
+.not-found-page h2 {
+  color: #ffffff;
+  font-size: 30px;
+}
+
+.not-found-page p {
+  color: #aab7c8;
+}
+
+.not-found-btn {
+  margin-top: 20px;
+  padding: 13px 25px;
+  color: white;
+  background: linear-gradient(100deg, #287de0, #7654db);
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* =================================
+   ASCORIX - GLOBAL 3D BACKGROUND
+================================= */
+
+html {
+  min-height: 100%;
+  background: #070b14;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  position: relative;
+  background: transparent;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* Animated glowing light layers */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(0, 119, 255, 0.20),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 85% 30%,
+      rgba(111, 66, 255, 0.16),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 50% 85%,
+      rgba(0, 195, 255, 0.12),
+      transparent 35%
+    );
+
+  background-size: 150% 150%;
+  animation: ambientGlow 16s ease-in-out infinite alternate;
+}
+
+/* Perspective grid */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(
+      rgba(95, 155, 255, 0.045) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(95, 155, 255, 0.045) 1px,
+      transparent 1px
+    );
+
+  background-size: 65px 65px;
+  transform: perspective(700px) rotateX(8deg) scale(1.15);
+  transform-origin: center top;
+  opacity: 0.45;
+
+  mask-image: linear-gradient(
+    to bottom,
+    black,
+    transparent 85%
+  );
+}
+
+/* Keep website content above background */
+#root {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
+
+/* Smooth ambient movement */
+@keyframes ambientGlow {
+  0% {
+    background-position: 0% 0%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 20% 100%;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  body::before {
+    animation: none;
+  }
+}
